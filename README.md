@@ -1,26 +1,31 @@
-# The Globe — A Shakespeare Programming Language Project
+# The Merchant of Fibonacci
 
-An interactive number oracle written in the Shakespeare Programming Language (SPL). The play asks the audience for two whole numbers, compares them, and announces their sum, difference, and product through stage dialogue.
+A small Shakespeare Programming Language (SPL) play that stages the Fibonacci sequence as a dialogue between characters.
 
-## Project
+## Source
 
-- `the_globe.spl` — the SPL source play.
-- `README.md` — project overview, language notes, and run instructions.
+- `the_merchant_of_fibonacci.spl` — the complete SPL play.
 
-## Language
+## What the play demonstrates
 
-SPL is an esoteric, stack-based language whose source code is formatted as a Shakespearean play. Characters act as variables, dialogue pushes values or performs operations, and stage directions control the flow.
+- A title, character declarations, acts, and scenes
+- Character names as program variables
+- Arithmetic expressions using character variables
+- Input and output statements
+- A scene transition used as a loop
 
 ## Run
 
-Install a compatible SPL interpreter/compiler, then run `the_globe.spl` with its documented command. Interpreter implementations differ; use the invocation documented by the implementation you install.
+Install an SPL interpreter that supports the syntax used by this source. One Python package implementation is distributed as `shakespearelang`; install it in a Python environment with:
 
-## What it demonstrates
+```bash
+python -m pip install shakespearelang
+```
 
-- Character-named variables
-- User input and output
-- Arithmetic
-- Conditional branching
-- A complete play structure with acts and scenes
+Interpreter distributions may expose different command-line entry points. Use the entry point documented by the installed implementation to execute `the_merchant_of_fibonacci.spl`.
 
-This repository contains an SPL source project, not a Python or JavaScript imitation of the language.
+## Notes
+
+SPL is an esoteric, stack-based language whose programs are formatted as plays. The source follows the character, dialogue, stage-direction, arithmetic, input/output, and scene-control conventions shown in the SPL Fibonacci example by the Shakespearelang project.
+
+The file has been committed as SPL source. It has **not** been run against an interpreter in this environment, so runtime behavior is not claimed as verified.
